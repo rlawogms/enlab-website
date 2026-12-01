@@ -88,6 +88,21 @@ a { color: inherit; }
   .profile-card { padding: 24px 20px; }
   .profile-photo { width: 100%; max-width: 220px; height: auto; aspect-ratio: 4/5; margin: 0 auto; }
 }
+
+.price-ref-section { max-width: 780px; margin: 0 auto; padding: 0 20px 32px; }
+.price-ref-section h2 { font-size: 17px; font-weight: 800; margin-bottom: 10px; color: #1a1a1a; }
+.price-ref-note { display: block; background: #FFF0E5; color: #8a5a1a; font-size: 12.5px; line-height: 1.6; padding: 10px 14px; border-radius: 10px; margin-bottom: 14px; }
+.price-ref-table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; border: 1px solid #EAEAEA; border-radius: 12px; overflow: hidden; }
+.price-ref-table th, .price-ref-table td { padding: 11px 10px; text-align: left; border-bottom: 1px solid #EEE; }
+.price-ref-table th { color: #999; font-weight: 700; font-size: 11.5px; background: #FAFAFA; }
+.price-ref-table td.pr-orig { color: #aaa; text-decoration: line-through; white-space: nowrap; }
+.price-ref-table td.pr-now { color: #1a1a1a; font-weight: 800; white-space: nowrap; }
+.price-ref-table td.pr-pct { color: #FF6A1A; font-weight: 700; white-space: nowrap; }
+@media (max-width: 680px) {
+  .price-ref-table { font-size: 12px; }
+  .price-ref-table th, .price-ref-table td { padding: 9px 6px; }
+}
+
 </style>
 </head>
 <body>
@@ -128,6 +143,20 @@ a { color: inherit; }
       </div>
     </div>
   </div>
+</section>
+
+<section class="price-ref-section">
+  <h2>조경필 교수 패스 참고 가격</h2>
+  <p class="price-ref-note">시기·구성에 따라 할인율이 바뀔 수 있어 참고용으로만 안내드립니다. 정확한 적용가는 아래 버튼에서 확인해주세요.</p>
+  <table class="price-ref-table">
+    <thead><tr><th>상품</th><th>정가</th><th>코드 적용가</th><th>할인율</th></tr></thead>
+    <tbody>
+      <tr><td>전기기사 1+1년패스(필기+실기)</td><td class="pr-orig">711,200원</td><td class="pr-now">400,000원</td><td class="pr-pct">44%↓</td></tr>
+      <tr><td>전기기사 필기패스</td><td class="pr-orig">483,000원</td><td class="pr-now">290,000원</td><td class="pr-pct">40%↓</td></tr>
+      <tr><td>전기산업기사 1년패스(필기+실기)</td><td class="pr-orig">572,011원</td><td class="pr-now">280,000원</td><td class="pr-pct">51%↓</td></tr>
+      <tr><td>전기산업기사 필기패스</td><td class="pr-orig">427,101원</td><td class="pr-now">210,000원</td><td class="pr-pct">51%↓</td></tr>
+    </tbody>
+  </table>
 </section>
 
 <section class="cta-section">
