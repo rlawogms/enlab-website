@@ -71,6 +71,15 @@ a { color: inherit; }
 .cta-section p { font-size: 13.5px; color: rgba(255,255,255,0.65); margin-bottom: 22px; }
 .btn-primary { background: #FF6A1A; color: #fff; padding: 14px 30px; border-radius: 10px; font-size: 14.5px; font-weight: 700; text-decoration: none; display: inline-block; }
 
+.kakao-float {
+  position: fixed; bottom: 28px; right: 24px;
+  background: #FEE500; color: #191919; font-weight: 700; font-size: 14px;
+  padding: 14px 22px; border-radius: 30px; border: none; cursor: pointer;
+  font-family: 'Noto Sans KR', sans-serif; box-shadow: 0 4px 16px rgba(254,229,0,0.5);
+  display: flex; align-items: center; gap: 8px; z-index: 999; text-decoration: none; transition: transform 0.2s;
+}
+.kakao-float:hover { transform: translateY(-2px); }
+
 .member-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 32px; }
 .member-card { background: #fff; border: 1px solid #EAEAEA; border-radius: 14px; padding: 20px; }
 .member-card h3 { font-size: 14px; font-weight: 800; margin-bottom: 8px; color: #FF6A1A; }
@@ -339,5 +348,9 @@ a { color: inherit; }
   <br>
   관련 사이트 : <a href="https://engineerlab-website.co.kr/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">엔지니어랩 공식 소개 사이트</a>
 </footer>
+
+<a href="https://open.kakao.com/o/sB9UDFNi" target="_blank" rel="noopener" class="kakao-float">
+  <i class="ti ti-message-circle"></i> 어려우신가요? 카톡 문의
+</a>
 </body>
 </html>
