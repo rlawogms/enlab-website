@@ -86,8 +86,13 @@ a { color: inherit; }
 .member-card p { font-size: 13px; color: #555; line-height: 1.7; }
 @media (max-width: 700px) { .member-cards { grid-template-columns: 1fr; } }
 
-.step-body img { width: 100%; max-width: 400px; border-radius: 10px; border: 1px solid #EAEAEA; display: block; margin-top: 12px; }
+.step-body img { width: 100%; max-width: 400px; border-radius: 10px; border: 1px solid #EAEAEA; display: block; margin-top: 12px; cursor: zoom-in; }
 .shot-step-caption { font-size: 12px; color: #999; margin-top: 6px; }
+
+#img-lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.88); z-index: 9999; cursor: zoom-out; align-items: center; justify-content: center; padding: 24px; }
+#img-lightbox.active { display: flex; }
+#img-lightbox img { max-width: 92vw; max-height: 92vh; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); cursor: zoom-out; }
+#img-lightbox .lightbox-close { position: absolute; top: 18px; right: 24px; color: #fff; font-size: 34px; line-height: 1; cursor: pointer; }
 
 .footer { background: #fff; border-top: 1px solid #EAEAEA; color: #999; padding: 32px 20px; font-size: 12px; line-height: 1.9; text-align: center; }
 
@@ -352,5 +357,25 @@ a { color: inherit; }
 <a href="https://open.kakao.com/o/sB9UDFNi" target="_blank" rel="noopener" class="kakao-float">
   <i class="ti ti-message-circle"></i> 카카오톡 상담
 </a>
+
+<div id="img-lightbox"><span class="lightbox-close">&times;</span><img id="img-lightbox-img" src="" alt=""></div>
+
+<script>
+  (function() {
+    var lightbox = document.getElementById('img-lightbox');
+    var lightboxImg = document.getElementById('img-lightbox-img');
+    document.querySelectorAll('.step-body img').forEach(function(img) {
+      img.addEventListener('click', function() {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add('active');
+      });
+    });
+    lightbox.addEventListener('click', function() {
+      lightbox.classList.remove('active');
+      lightboxImg.src = '';
+    });
+  })();
+</script>
 </body>
 </html>
